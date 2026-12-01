@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MIBC-Value | Perioperative treatment economics</title>
+<style>
+:root{--ink:#182f48;--blue:#245891;--line:#cad6e2;color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:var(--ink);font:16px/1.55 Arial,sans-serif}aside{position:fixed;inset:0 auto 0 0;width:248px;background:#142f4e;color:white;padding:32px 18px;overflow-y:auto;z-index:5}.brand{font:bold 24px Arial,sans-serif;padding:0 12px 26px;border-bottom:1px solid #405770}.brand span{color:#a8c8eb}nav{display:grid;gap:5px;margin-top:26px}nav > a{color:#dae5f2;text-decoration:none;padding:10px 13px;border-radius:6px}nav > a:hover,nav > a[aria-current]{background:#2b5078;color:white}main{margin-left:248px;padding:clamp(24px,5vw,76px);max-width:1380px}article{max-width:1020px}article>p,.prose{max-width:72ch}h1,h2,caption,.summary strong{font-family:Arial,sans-serif}h1{font-size:clamp(35px,4vw,58px);font-weight:normal;letter-spacing:-.035em;line-height:1.09;margin:0 0 22px}h2{font-weight:normal;line-height:1.2}p{margin:12px 0 20px}.intro{font-size:19px;max-width:60ch}.cta{display:inline-block;background:var(--blue);color:white;padding:10px 18px;border-radius:5px;text-decoration:none}.strategies{margin-top:44px;padding-top:10px;border-top:1px solid var(--line)}dt{font-weight:bold}dd{margin:2px 0 18px}.controls,.switch,.wtp{display:flex;gap:12px;align-items:center}.controls{margin:18px 0;flex-wrap:wrap}.switch{background:#e2eaf4;padding:4px;border-radius:7px;gap:2px}button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;border-radius:5px;background:transparent;padding:7px 12px}button[aria-pressed=true]{background:var(--blue);color:white}form,.scroll{background:white;border:1px solid var(--line);border-radius:10px;padding:20px}form label{font-weight:600;display:block}.wtp{margin:8px 0 16px}.wtp input[type=range]{flex:1;min-width:0;accent-color:var(--blue)}input[type=number]{width:100%;padding:7px;border:1px solid #99acc1;border-radius:4px;background:white}.wtp input[type=number]{width:124px}input:invalid{border-color:#af3222}details{border-top:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:bold}.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:14px}#reset{border:1px solid var(--line);color:var(--blue)}.summary{border-left:4px solid var(--blue);background:#e2ecf8;padding:16px 20px;margin:22px 0}.summary strong{display:block;font-size:23px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:580px;font-variant-numeric:tabular-nums}caption{text-align:left;font-size:24px;padding-bottom:12px}th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right}th:first-child{text-align:left}thead th{font-size:13px}.note,footer{color:#4d6176}footer{font-size:13px;margin-top:50px;border-top:1px solid var(--line);padding-top:16px}header{display:none}:focus-visible{outline:3px solid #4c91dd;outline-offset:3px}h1:focus{outline:none}
+@media(max-width:760px){aside{position:static;width:auto;padding:0;background:#142f4e}.brand{display:none}header{position:sticky;top:0;z-index:6;background:#142f4e;color:white;display:flex;justify-content:space-between;align-items:center;padding:10px 18px;font:bold 21px Arial,sans-serif}header button{border:1px solid #7792b0;font:15px Arial,sans-serif}nav{display:none;position:fixed;top:54px;left:0;right:0;margin:0;padding:12px;background:#142f4e;max-height:calc(100dvh - 54px);overflow:auto}nav.open{display:grid}main{margin:0;padding:30px 18px}.scroll{padding:12px}form{padding:16px}}
+
+.contact{margin:16px 12px 0;padding-top:16px;border-top:1px solid #405770;color:#dae5f2;font-size:13px;line-height:1.55;font-style:normal}
+.contact p{margin:0 0 10px}.contact a{color:#c3e0ff;text-underline-offset:3px}.contact strong{color:white}
+@media(min-width:761px){aside{display:flex;flex-direction:column}nav{display:flex;flex:1 0 auto;flex-direction:column}.contact{margin-top:auto}}
+@media(max-width:760px){nav{max-height:calc(100vh - 54px);max-height:calc(100dvh - 54px)}}
+.equation{background:#e6eef8;border-left:3px solid #245891;padding:15px 18px;margin:14px 0;max-width:74ch;font-weight:600}.model-panel{background:white;border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:12px}.model-panel summary{color:#20486e}.param-wrap{overflow-x:auto;margin-top:12px}.params caption{font:600 16px Arial,sans-serif;text-align:left;margin:4px 0}.params td,.params th{text-align:left;vertical-align:top;font-size:14px}.params thead{background:#ebf1f8}.params tbody th{font-weight:600}.params{min-width:540px}article h2{margin-top:30px;color:#23486a}@media(max-width:760px){.model-panel{padding:12px}.params td,.params th{padding:8px}.params{min-width:460px}}</style><body><header>MIBC-Value<button id="menu" aria-expanded="false" aria-controls="navigation">☰ Menu</button></header><aside><div class="brand">MIBC<span>-Value</span></div><nav id="navigation" aria-label="Main navigation"><a href="#home">Home</a><a href="#run-model">Run Model</a><a href="#meaning">What Does This Mean?</a><a href="#clinical">Clinical Relevance</a><a href="#details">Model Details</a><address class="contact"><p>For questions, suggestions, or comments, please contact <a href="mailto:xue200049@gmail.com">xue200049@gmail.com</a>.</p><strong>Dr Zihan Xue</strong><br>The Second Hospital of Tianjin Medical University<br>Tianjin, China</address></nav></aside><main><article id="home"><h1 tabindex="-1">Perioperative treatment economics in bladder cancer</h1><p class="intro">Explore ten-year cost-effectiveness scenarios for patients with cisplatin-ineligible muscle-invasive bladder cancer, informed by VOLGA and KEYNOTE-905/EV-303.</p><a class="cta" href="#run-model">Run Model →</a><div class="strategies"><h2>Treatment strategies</h2><dl><dt>RC</dt><dd>Radical cystectomy alone</dd><dt>EVD · VOLGA</dt><dd>Enfortumab vedotin plus durvalumab before surgery, followed by durvalumab.</dd><dt>EVP · KEYNOTE-905/EV-303</dt><dd>Enfortumab vedotin plus pembrolizumab before surgery, followed by the combination.</dd></dl></div></article><article id="run-model" hidden><h1 tabindex="-1">Run Model</h1><div class="controls"><span id="setting">Health care setting</span><div role="group" aria-labelledby="setting" class="switch"><button data-country="US" aria-pressed="true">United States</button><button data-country="CN" aria-pressed="false">China</button></div></div>
+<form id="inputs" onsubmit="return false">
+<label for="wtp">Willingness to pay per QALY <span class="unit"></span></label>
+<div class="wtp"><input id="slider" type="range" aria-label="Adjust willingness to pay"><input id="wtp" type="number" min="0" step="any" required></div>
+<details><summary>Drug prices and adjuvant treatment</summary><p>Enter local prices per milligram and the percentage starting adjuvant therapy in each strategy.</p><div class="fields"></div></details>
+<button type="button" id="reset">Restore study defaults</button></form>
+<section class="summary" aria-live="polite"><strong id="winner"></strong><span id="interpret"></span></section>
+<div class="scroll"><table><caption>Scenario outcomes per patient</caption><thead><tr><th scope="col">Strategy</th><th scope="col" id="costHead">Total cost</th><th scope="col">QALYs</th><th scope="col">ICER vs RC<br><small>per QALY gained</small></th><th scope="col">Net monetary benefit</th></tr></thead><tbody id="rows"></tbody></table></div><p class="note"><small>RC = radical cystectomy alone. ICER = incremental cost-effectiveness ratio. QALY = quality-adjusted life-year.</small></p>
+</article><article id="meaning" hidden><h1 tabindex="-1">What Does This Mean?</h1><p class="intro">Read the results as a comparison of costs and health gained per patient over ten years. Radical cystectomy alone (RC) is the reference for both ICERs.</p>
+<h2>What does one QALY represent?</h2><p>A quality-adjusted life-year (QALY) combines time alive with health-related quality of life. For example, two years lived at a health utility of 0.75 contribute 1.5 QALYs before discounting.</p>
+<h2>What is willingness to pay?</h2><p>The willingness-to-pay (WTP) threshold is the value a decision-maker assigns to one additional QALY. The study defaults are US$150,000 per QALY in the United States and ¥298,995 per QALY in China. Moving the WTP slider changes how health gains are valued. It leaves treatment costs and QALYs unchanged.</p>
+<h2>What does the ICER tell me?</h2><p>The incremental cost-effectiveness ratio (ICER) answers a specific question: how much additional spending accompanies each additional QALY gained over RC?</p>
+<div class="equation">ICER vs RC = (strategy cost − RC cost) / (strategy QALYs − RC QALYs)</div>
+<p>When a strategy costs more and gains QALYs, an ICER below WTP means the health gain is worth more than its extra cost at that threshold. Above WTP, the extra cost exceeds that value. A strategy that costs less and gains more QALYs dominates its comparator. One that costs more and yields fewer QALYs is dominated.</p>
+<h2>Which strategy offers the greatest value?</h2><p>Net monetary benefit (NMB) expresses health and spending in the same currency. Among all three strategies, the one with the highest NMB is economically preferred at the chosen threshold. Incremental NMB is the difference between the NMBs of two strategies. A positive difference favours the first strategy.</p><div class="equation">NMB = WTP × QALYs − total cost</div>
+<h2>A worked example from the US base case</h2><p>Compared with RC, EVD adds $140,388 and 1.258 QALYs per patient. Using unrounded values gives an ICER of $111,615 per QALY. Both EVD and EVP fall below the US threshold when each is compared with RC. Moving from EVD to EVP, however, costs $253,008 per additional modelled QALY. At $150,000 per QALY, EVD therefore has the highest NMB.</p><a class='cta' href='#run-model'>Explore a different threshold →</a></article><article id="clinical" hidden><h1 tabindex="-1">Clinical Relevance</h1><p class="intro">For a patient with cisplatin-ineligible muscle-invasive bladder cancer who is being considered for cystectomy, the economic question extends beyond the cost of treatment before surgery.</p>
+<h2>What changes after cystectomy?</h2><p>Both perioperative strategies include enfortumab vedotin (EV) before surgery. In the VOLGA regimen (EVD), postoperative therapy uses durvalumab alone. In KEYNOTE-905/EV-303 (EVP), postoperative treatment includes EV and pembrolizumab. As a result, the price of EV and the proportion starting postoperative therapy affect the two cost estimates differently.</p>
+<h2>How could a hospital use these results?</h2><p>Select the relevant country and enter the local acquisition price per milligram. Then vary the proportion starting adjuvant therapy while keeping drug prices fixed. This shows how much each assumption contributes to the cost per patient. A hospital estimating its annual budget would also need its eligible patient volume and the timing of expenditure.</p>
+<h2>What can clinicians discuss with patients?</h2><p>The model reports average health outcomes and costs from the payer’s perspective. It does not estimate an individual’s survival or out-of-pocket bill. For someone concerned about returning for treatment after surgery, discuss the expected visits, recovery, possible adverse effects and personal priorities alongside the evidence for each regimen.</p>
+<h2>How should a change in ranking be interpreted?</h2><p>A lower drug price can make a regimen economically preferable even when its modelled health benefit stays the same. Likewise, reducing adjuvant uptake in this calculator changes expenditure only. That scenario cannot establish the clinical safety of omitting treatment. VOLGA and KEYNOTE-905/EV-303 enrolled separate populations, so the economic ranking cannot establish head-to-head clinical superiority.</p></article><article id="details" hidden><h1 tabindex="-1">Model Details</h1><p class="intro">The calculator starts from the study’s TreeAge base case and recalculates drug expenditure for each scenario. Costs are shown in local currency.</p><details class="model-panel" open><summary>Model structure and health states</summary><div class="param-wrap" role="region" tabindex="0" aria-label="Cohort model design"><table class="params"><caption>Cohort model design</caption><thead><tr><th scope="col">Parameter</th><th scope="col">Model setting</th><th scope="col">Basis</th></tr></thead><tbody><tr><th scope="row">Perspective</th><td>US payer; China payer scenario</td><td>Study design</td></tr><tr><th scope="row">Starting state</th><td>Pre-event (disease-free)</td><td>TreeAge cohort model</td></tr><tr><th scope="row">Subsequent states</th><td>Post-event (recurrence) and death</td><td>TreeAge cohort model</td></tr><tr><th scope="row">Analysis horizon</th><td>10 years; 120 monthly cycles</td><td>Base-case design</td></tr><tr><th scope="row">Discounting</th><td>3% annually for costs and QALYs</td><td>Study assumption</td></tr><tr><th scope="row">Cycle timing</th><td>Half-cycle correction</td><td>TreeAge cohort model</td></tr><tr><th scope="row">Treatment effect after month 48</th><td>Hazard ratio versus RC set to 1; previously accrued benefit retained</td><td>Base-case extrapolation</td></tr><tr><th scope="row">Utility before an event</th><td>0.863</td><td>Study clinical-input workbook</td></tr><tr><th scope="row">Utility after an event</th><td>0.783</td><td>Study clinical-input workbook</td></tr></tbody></table></div></details><details class="model-panel" open><summary>Adjustable parameters and sources</summary><div class="param-wrap" role="region" tabindex="0" aria-label="Editable study defaults"><table class="params"><caption>Editable study defaults</caption><thead><tr><th scope="col">Parameter</th><th scope="col">United States</th><th scope="col">China</th><th scope="col">Basis</th></tr></thead><tbody><tr><th scope="row">WTP (local currency per QALY)</th><td>150,000</td><td>298,995</td><td>Study threshold</td></tr><tr><th scope="row">Enfortumab vedotin (USD or CNY per mg)</th><td>146.10</td><td>260.89</td><td>Country-specific price in calculator</td></tr><tr><th scope="row">Pembrolizumab (USD or CNY per mg)</th><td>62.30</td><td>179.20</td><td>Country-specific price in calculator</td></tr><tr><th scope="row">Durvalumab (USD or CNY per mg)</th><td>8.80</td><td>36.20</td><td>Country-specific price in calculator</td></tr><tr><th scope="row">Start adjuvant therapy, EVP</th><td>58.8%</td><td>58.8%</td><td>KEYNOTE-905/EV-303: 100/170 randomized</td></tr><tr><th scope="row">Start adjuvant therapy, EVD</th><td>67.4%</td><td>67.4%</td><td>VOLGA: 157/233 randomized</td></tr></tbody></table></div></details><details class="model-panel"><summary>Fixed dosing and treatment exposure</summary><div class="param-wrap" role="region" tabindex="0" aria-label="Treatment exposure used to adjust costs"><table class="params"><caption>Treatment exposure used to adjust costs</caption><thead><tr><th scope="col">Parameter</th><th scope="col">Value used</th><th scope="col">Basis</th></tr></thead><tbody><tr><th scope="row">Reference body weight</th><td>70 kg</td><td>Study dosing assumption</td></tr><tr><th scope="row">EV per administration</th><td>87.5 mg (1.25 mg/kg)</td><td>Study dosing assumption</td></tr><tr><th scope="row">Pembrolizumab per administration</th><td>200 mg</td><td>EVP cost equation</td></tr><tr><th scope="row">Durvalumab per administration</th><td>1,500 mg</td><td>EVD cost equation</td></tr><tr><th scope="row">Preoperative treatment</th><td>3 cycles; two EV doses and one checkpoint inhibitor dose per cycle</td><td>Both cost equations</td></tr><tr><th scope="row">Postoperative durvalumab</th><td>9 doses per EVD adjuvant starter</td><td>VOLGA-based cost equation</td></tr><tr><th scope="row">Postoperative EV</th><td>92% of EVP starters × 6 cycles × 2 doses</td><td>EV-303 treatment exposure</td></tr><tr><th scope="row">Postoperative pembrolizumab</th><td>96% of EVP starters × 12 doses</td><td>EV-303 treatment exposure</td></tr><tr><th scope="row">EV use after recurrence</th><td>RC: 17/65; EVD: 2/30. Costed at 5 cycles × 3 doses.</td><td>Calculator recurrence-cost equation</td></tr><tr><th scope="row">Discounted recurrence entries per patient</th><td>RC: 0.617494; EVD: 0.358335</td><td>TreeAge transition weights used in EV repricing</td></tr></tbody></table></div></details><details class="model-panel"><summary>Base-case outputs and scenario assumptions</summary><div class="param-wrap" role="region" tabindex="0" aria-label="Fixed starting values per patient"><table class="params"><caption>Fixed starting values per patient</caption><thead><tr><th scope="col">Strategy</th><th scope="col">US cost (USD)</th><th scope="col">China cost (CNY)</th><th scope="col">Discounted QALYs</th></tr></thead><tbody><tr><th scope="row">RC</th><td>94,261</td><td>172,718</td><td>3.4752</td></tr><tr><th scope="row">EVD</th><td>234,649</td><td>674,753</td><td>4.7329</td></tr><tr><th scope="row">EVP</th><td>314,167</td><td>669,400</td><td>5.0472</td></tr></tbody></table></div><p>Country-specific totals include costs already incorporated in the TreeAge model. The calculator adds the difference between scenario and base-case drug expenditure to each starting cost. Survival trajectories, utilities and QALYs stay fixed. All calculations use full precision before display rounding.</p></details></article><footer>MIBC-Value · Internal research preview</footer></main><script>
+const results = {"US": {"RC": {"cost": 94261.44045783445, "qaly": 3.475165306653507}, "EVD": {"cost": 234649.46580501666, "qaly": 4.73294922594996}, "EVP": {"cost": 314166.58388706326, "qaly": 5.047236466718131}}, "CN": {"EVD": {"cost": 674752.852177331, "qaly": 4.73294922594996}, "EVP": {"cost": 669399.865715567, "qaly": 5.047236466718131}, "RC": {"cost": 172718.4155297791, "qaly": 3.475165306653507}}};
+
+const base = {
+ US:{wtp:150000,ev:146.1,p:62.3,d:8.8,evp:58.8,evd:67.4},
+ CN:{wtp:298995,ev:260.89,p:179.2,d:36.2,evp:58.8,evd:67.4}
+};
+const scenarios={US:{...base.US},CN:{...base.CN}};
+const fields={ev:'Enfortumab vedotin',p:'Pembrolizumab',d:'Durvalumab',evp:'EVP adjuvant initiation',evd:'EVD adjuvant initiation'};
+const byId=id=>document.getElementById(id);
+let country='US';
+function drugCosts(x) {
+ const ev=87.5*x.ev, p=200*x.p, d=1500*x.d;
+ // Discounted DFS-to-recurrence entries from the 120 TreeAge transition stages.
+ const rcRecurrence=0.6174938487333212, evdRecurrence=0.3583354104224031;
+ return {
+ RC:rcRecurrence*(17/65)*5*3*ev,
+ EVD:3*(2*ev+d)+x.evd/100*9*d+evdRecurrence*(2/30)*5*3*ev,
+ EVP:3*(2*ev+p)+x.evp/100*(0.92*12*ev+0.96*12*p)
+ };
+}
+function outcomes(region,x){
+ const original=drugCosts(base[region]), scenario=drugCosts(x);
+ return Object.entries(results[region]).map(([arm,{cost,qaly}])=>{
+  const total=cost+(scenario[arm]-original[arm]);
+  return {arm,cost:total,qaly,nmb:x.wtp*qaly-total};
+ }).sort((a,b)=>['RC','EVD','EVP'].indexOf(a.arm)-['RC','EVD','EVP'].indexOf(b.arm));
+}
+function refresh(){
+ const body=byId('rows');body.textContent='';
+ if(!byId('inputs').checkValidity()){
+  byId('winner').textContent='Check the highlighted input';
+  byId('interpret').textContent='Enter a non-negative value for every field and a percentage from 0 to 100.';return;
+ }
+ const x=Object.fromEntries(Object.keys(base[country]).map(key=>[key,byId(key).valueAsNumber]));
+ Object.assign(scenarios[country],x);
+ const currency=country==='US'?'USD':'CNY';
+ const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency,currencyDisplay:'narrowSymbol',minimumFractionDigits:0,maximumFractionDigits:0}).format(n);
+ const arms=outcomes(country,x), rc=arms[0];
+ const top=Math.max(...arms.map(a=>a.nmb));
+ const winners=arms.filter(a=>Math.abs(a.nmb-top)<1e-7).map(a=>a.arm);
+ byId('winner').textContent=winners.join(' and ')+(winners.length===1?' has':' share')+' the highest net monetary benefit';
+ byId('interpret').textContent='At '+money(x.wtp)+' per QALY in this '+(country==='US'?'US':'China')+' scenario.';
+ byId('costHead').textContent='Total cost ('+currency+')';
+ for(const a of arms){
+  const row=body.insertRow(), label=document.createElement('th');label.scope='row';label.textContent=a.arm;row.append(label);
+  row.insertCell().textContent=money(a.cost);row.insertCell().textContent=a.qaly.toFixed(3);
+  row.insertCell().textContent=a.arm==='RC'?'Reference':a.cost<=rc.cost?'Dominant':money((a.cost-rc.cost)/(a.qaly-rc.qaly));
+  row.insertCell().textContent=money(a.nmb);
+ }
+ byId('slider').max=Math.max(country==='US'?300000:600000,x.wtp);byId('slider').value=x.wtp;
+}
+function selectCountry(region){
+ country=region;const unit=region==='US'?'USD':'CNY';
+ document.querySelector('.unit').textContent='('+unit+')';
+ for(const name of Object.keys(base[region]))byId(name).value=scenarios[region][name];
+ for(const key of ['ev','p','d'])byId('label-'+key).textContent=fields[key]+' ('+unit+'/mg)';
+ for(const b of document.querySelectorAll('[data-country]'))b.setAttribute('aria-pressed',String(b.dataset.country===country));
+ refresh();
+}
+for(const [key,name] of Object.entries(fields)){
+ const wrapper=document.createElement('div'), label=document.createElement('label'),input=document.createElement('input');
+ label.htmlFor=key;label.id='label-'+key;label.textContent=name+' (%)';
+ input.type='number';input.step='any';input.min='0';input.required=true;input.id=key;
+ if(key==='evp'||key==='evd')input.max='100';
+ wrapper.append(label,input);document.querySelector('.fields').append(wrapper);
+}
+byId('inputs').addEventListener('input',e=>{if(e.target.id==='slider')byId('wtp').value=e.target.value;refresh()});
+byId('reset').addEventListener('click',()=>{scenarios[country]={...base[country]};selectCountry(country)});
+for(const b of document.querySelectorAll('[data-country]'))b.addEventListener('click',()=>selectCountry(b.dataset.country));
+byId('slider').step='1';
+selectCountry('US');
+</script><script>
+const menu=document.querySelector('#menu'), nav=document.querySelector('nav');
+function toggleMenu(open){nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',String(open))}
+function showPage(){
+ const pages=[...document.querySelectorAll('article')];
+ const page=pages.find(p=>'#'+p.id===location.hash)||pages[0];
+ pages.forEach(p=>p.hidden=p!==page);
+ nav.querySelectorAll('a[href^="#"]').forEach(a=>{if(a.hash==='#'+page.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ toggleMenu(false);window.scrollTo(0,0);
+}
+menu.onclick=()=>toggleMenu(menu.getAttribute('aria-expanded')!=='true');
+nav.onclick=e=>{if(e.target.closest('a'))toggleMenu(false)};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggleMenu(false);menu.focus()}});
+matchMedia('(max-width:760px)').addEventListener('change',()=>toggleMenu(false));
+window.addEventListener('hashchange',()=>{showPage();document.querySelector('article:not([hidden]) h1').focus()});
+showPage();
+</script></body></html>
